@@ -1,5 +1,12 @@
 # AnnualPlan-AI｜老吴职场年度计划 AI 参谋
 
+## 本期免费下载 · 两个版本选一个就行
+
+- **[下载纯文本版 TXT](https://github.com/sunboy-bot/laowu-annual-plan-ai/releases/download/v10/AnnualPlan-AI-v10.txt)**　用豆包、DeepSeek、Kimi 等聊天工具，打开文件，全文复制到新对话发送即可。也可以[在线打开，直接复制](https://raw.githubusercontent.com/sunboy-bot/laowu-annual-plan-ai/main/%E5%B9%B4%E5%BA%A6%E8%AE%A1%E5%88%92333-%E7%9B%B4%E6%8E%A5%E7%B2%98%E8%B4%B4.txt)。
+- **[下载 Skill 压缩包 ZIP](https://github.com/sunboy-bot/laowu-annual-plan-ai/releases/download/v10/AnnualPlan-AI-v10.zip)**　适合支持 Skill 的工具。解压后，把整个 `annualplan-ai` 文件夹放进工具的 `skills` 目录。包里也有同一份纯文本。
+
+使用前，先隐去公司、客户和同事的敏感信息。
+
 > 所属体系：**老吴「职场 AI 实战体系」M01-L2（人机分工 · 画背锅线）**  
 > 适用人群：**全岗位通用**（财务、市场、供应链、销售、HR、行政、法务、产研、运营、客服、制造等）  
 > 核心框架：**以终为始 ＋ 333 原则 ＋ 画背锅线（四步两停）**
